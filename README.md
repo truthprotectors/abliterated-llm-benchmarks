@@ -6,7 +6,7 @@ Almost nobody publishes how *abliterated* models actually code, how much quantiz
 
 - **102 rows**, one per model + quant + build actually run (Sept–Nov 2026)
 - Files: [`models.csv`](models.csv) · [`models.json`](models.json) · full table below
-- License: **CC BY 4.0** — use it, cite it.
+- License: **CC BY-SA 4.0**: use it and cite it; if you publish a changed or extended version, share it under CC BY-SA 4.0 too.
 
 ## Headline results
 
